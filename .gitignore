@@ -1,0 +1,15 @@
+# Local dependencies and generated runtime files
+node_modules/
+npm-debug.log*
+.env
+.env.*
+!.env.example
+
+# Operating-system/editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local logs
+*.log

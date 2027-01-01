@@ -1,0 +1,11 @@
+{
+  "name": "Setu – Health and Hospital Support",
+  "short_name": "Setu",
+  "description": "Find government health and hospital support in simple language.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
